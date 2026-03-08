@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bajonero Viejo | Hamburguesas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700;900&family=Permanent+Marker&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- SPLASH -->
+  <div id="splash" class="splash">
+    <img src="img/logo.png" class="splash-logo" id="splash-logo" alt="Bajonero Viejo">
+    <p class="splash-sub">AMOR POR LAS BURGER</p>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <img src="img/logo.png" class="nav-logo-img" alt="Bajonero Viejo">
+    <ul class="nav-links">
+      <li><a href="#hero">Inicio</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#about">Nosotros</a></li>
+      <li><a href="#contact">Contacto</a></li>
+    </ul>
+    <button class="nav-order-btn" onclick="document.getElementById('menu').scrollIntoView({behavior:'smooth'})">
+      Pedir Ahora
+    </button>
+    <button class="nav-hamburger" id="nav-toggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobile-menu">
+    <ul>
+      <li><a href="#hero">Inicio</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#about">Nosotros</a></li>
+      <li><a href="#contact">Contacto</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <h1 class="hero-title reveal-up">
+        Amor Por<br>Las Burger
+      </h1>
+      <p class="hero-desc reveal-up delay-1">
+        Medallones a la parrilla, pan de papa artesanal y cheddar fundido. De miercoles a domingos, de 19 a 23 hs.
+      </p>
+      <button class="btn-primary reveal-up delay-2" onclick="document.getElementById('menu').scrollIntoView({behavior:'smooth'})">
+        Ver Menu
+      </button>
+    </div>
+    <div class="hero-burger reveal-scale">
+      <img src="img/doble-cheese-bacon.jpg" alt="Hamburguesa Doble Cheese Bacon del Bajonero Viejo">
+    </div>
+    <div class="hero-smoke smoke-1"></div>
+    <div class="hero-smoke smoke-2"></div>
+    <div class="hero-smoke smoke-3"></div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features-strip">
+    <div class="feature reveal-up">
+      <svg class="feature-icon-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="12" cy="12" r="10"/><path d="M8 12h8M12 8v8"/>
+      </svg>
+      <h3>Medallon 120gr</h3>
+      <p>Carne de primera cocinada al punto</p>
+    </div>
+    <div class="feature reveal-up delay-1">
+      <svg class="feature-icon-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <rect x="3" y="6" width="18" height="12" rx="2"/><line x1="3" y1="12" x2="21" y2="12"/>
+      </svg>
+      <h3>Cheddar Fundido</h3>
+      <p>Queso cheddar derretido al momento</p>
+    </div>
+    <div class="feature reveal-up delay-2">
+      <svg class="feature-icon-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path d="M5 18 Q12 4 19 18 Z"/>
+      </svg>
+      <h3>Pan de Papa</h3>
+      <p>Nuestro pan artesanal, suave y dorado</p>
+    </div>
+    <div class="feature reveal-up delay-3">
+      <svg class="feature-icon-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12 2 L15 9 L22 9 L16 14 L18 21 L12 17 L6 21 L8 14 L2 9 L9 9 Z"/>
+      </svg>
+      <h3>Calidad Premium</h3>
+      <p>Ingredientes seleccionados</p>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="menu-section" id="menu">
+    <h2 class="section-title reveal-up">Nuestro Menu</h2>
+    <p class="section-subtitle reveal-up delay-1">Selecciona tu producto y personalizalo a tu gusto</p>
+    <div class="category-tabs reveal-up delay-2" id="category-tabs"></div>
+    <div class="menu-grid" id="menu-grid"></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about-section" id="about">
+    <div class="about-content">
+      <h2 class="section-title reveal-left">El Bajonero Viejo</h2>
+      <p class="reveal-left delay-1">
+        Nacimos con una sola mision: hacer las mejores burgers con medallones de primera,
+        pan de papa artesanal y el cheddar mas fundido que vas a probar.
+      </p>
+      <p class="reveal-left delay-2">
+        De miercoles a domingos, de 19 a 23 hs, en Capitan Murga 145.
+        Hamburguesas, sanguches de vacio y combos que no te vas a olvidar.
+      </p>
+      <div class="about-stats reveal-left delay-3">
+        <div class="stat">
+          <span class="stat-number" data-target="6497">0</span>
+          <span class="stat-label">Seguidores</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-target="100">0</span>%
+          <span class="stat-label">Carne de res</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-target="4">0</span>.9
+          <span class="stat-label">Calificacion</span>
+        </div>
+      </div>
+    </div>
+    <div class="about-visual reveal-right">
+      <div class="about-graffiti">B.V.</div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact-section" id="contact">
+    <h2 class="section-title reveal-up">Encontranos</h2>
+    <div class="contact-layout">
+      <div class="contact-map reveal-up delay-1">
+        <iframe
+          src="https://maps.google.com/maps?q=Capitan+Murga+145,+Trelew,+Chubut,+Argentina&z=16&output=embed"
+          allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+      <div class="contact-info">
+        <div class="contact-item reveal-up delay-1">
+          <div class="contact-item-icon">
+            <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div>
+            <h4>Direccion</h4>
+            <p>Capitan Murga 145</p>
+          </div>
+        </div>
+        <div class="contact-item reveal-up delay-2">
+          <div class="contact-item-icon">
+            <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <div>
+            <h4>Telefono</h4>
+            <a href="tel:2804967021">2804967021</a>
+          </div>
+        </div>
+        <div class="contact-item reveal-up delay-2">
+          <div class="contact-item-icon">
+            <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="#fff" stroke="none"/></svg>
+          </div>
+          <div>
+            <h4>Instagram</h4>
+            <a href="https://www.instagram.com/bajoneroviejo/" target="_blank" rel="noopener">@bajoneroviejo</a>
+          </div>
+        </div>
+        <div class="contact-item reveal-up delay-3">
+          <div class="contact-item-icon">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <div>
+            <h4>Horario</h4>
+            <p>Mie a Dom &middot; 19:00 a 23:00</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <img src="img/logo.png" class="footer-logo-img" alt="Bajonero Viejo">
+    <p>&copy; 2026 Hamburguesas Bajonero Viejo. Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- CUSTOMIZATION MODAL -->
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal" id="customize-modal">
+      <button class="modal-close" id="modal-close">&times;</button>
+      <div class="modal-header">
+        <div class="modal-burger-icon" id="modal-burger-icon"></div>
+        <div>
+          <h2 class="modal-title" id="modal-title"></h2>
+          <p class="modal-desc" id="modal-desc"></p>
+          <p class="modal-price" id="modal-price"></p>
+        </div>
+      </div>
+      <div class="modal-body">
+        <!-- Extras -->
+        <div class="customize-group">
+          <h3>Extras</h3>
+          <div class="option-row wrap">
+            <label class="option-card checkbox" data-extra="3000">
+              <input type="checkbox" name="extra" value="bacon">
+              <span class="option-name">Bacon extra</span>
+              <span class="option-extra">+$3.000</span>
+            </label>
+            <label class="option-card checkbox" data-extra="2500">
+              <input type="checkbox" name="extra" value="egg">
+              <span class="option-name">Huevo frito</span>
+              <span class="option-extra">+$2.500</span>
+            </label>
+            <label class="option-card checkbox" data-extra="2000">
+              <input type="checkbox" name="extra" value="cheese">
+              <span class="option-name">Cheddar extra</span>
+              <span class="option-extra">+$2.000</span>
+            </label>
+            <label class="option-card checkbox" data-extra="2000">
+              <input type="checkbox" name="extra" value="onion">
+              <span class="option-name">Cebolla caram.</span>
+              <span class="option-extra">+$2.000</span>
+            </label>
+          </div>
+        </div>
+        <!-- Sauces -->
+        <div class="customize-group">
+          <h3>Salsas</h3>
+          <div class="option-row wrap">
+            <label class="option-card checkbox" data-extra="0">
+              <input type="checkbox" name="sauce" value="ketchup">
+              <span class="option-name">Ketchup</span>
+              <span class="option-extra">Gratis</span>
+            </label>
+            <label class="option-card checkbox" data-extra="0">
+              <input type="checkbox" name="sauce" value="mustard">
+              <span class="option-name">Mostaza</span>
+              <span class="option-extra">Gratis</span>
+            </label>
+            <label class="option-card checkbox" data-extra="0">
+              <input type="checkbox" name="sauce" value="mayo">
+              <span class="option-name">Mayonesa</span>
+              <span class="option-extra">Gratis</span>
+            </label>
+            <label class="option-card checkbox" data-extra="1500">
+              <input type="checkbox" name="sauce" value="bbq">
+              <span class="option-name">BBQ</span>
+              <span class="option-extra">+$1.500</span>
+            </label>
+          </div>
+        </div>
+        <!-- Notes -->
+        <div class="customize-group">
+          <h3>Notas especiales</h3>
+          <textarea class="notes-input" id="order-notes" placeholder="Ej: Sin cebolla, carne bien cocida..."></textarea>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <div class="modal-total">Total: <span id="modal-total-price">$0</span></div>
+        <button class="btn-primary btn-add" id="btn-add-order">Agregar al Pedido</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ORDER FAB & SIDEBAR -->
+  <div class="order-fab" id="order-fab" style="display:none;">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+    <span id="order-count">0</span>
+  </div>
+
+  <div class="order-sidebar" id="order-sidebar">
+    <div class="sidebar-header">
+      <h3>Tu Pedido</h3>
+      <button class="sidebar-close" id="sidebar-close">&times;</button>
+    </div>
+    <!-- Delivery toggle -->
+    <div class="delivery-toggle" id="delivery-toggle">
+      <div class="delivery-option active" data-mode="pickup">
+        Retiro
+        <small>Capitan Murga 145</small>
+      </div>
+      <div class="delivery-option" data-mode="delivery">
+        Envio
+        <small>+$3.500</small>
+      </div>
+    </div>
+    <!-- Schedule toggle -->
+    <div class="schedule-section">
+      <p class="schedule-label">¿Cuándo lo querés?</p>
+      <div class="schedule-toggle" id="schedule-toggle">
+        <div class="schedule-option active" data-mode="asap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          Lo antes posible
+        </div>
+        <div class="schedule-option" data-mode="scheduled">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          Programar hora
+        </div>
+      </div>
+      <div class="schedule-time-picker" id="schedule-time-picker" style="display:none;">
+        <select class="time-select" id="order-time"></select>
+      </div>
+    </div>
+    <div class="sidebar-items" id="sidebar-items">
+      <p class="empty-order">Tu pedido esta vacio</p>
+    </div>
+    <div class="sidebar-footer" id="sidebar-footer" style="display:none;">
+      <div class="delivery-fee" id="delivery-fee-label"></div>
+      <div class="sidebar-total">Total: <span id="sidebar-total">$0</span></div>
+      <button class="btn-primary btn-whatsapp" id="btn-send-order">
+        Enviar pedido por WhatsApp
+      </button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
